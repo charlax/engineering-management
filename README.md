@@ -891,6 +891,7 @@ Specifics about hiring engineering managers:
 
 - [How GitHub does take home technical interviews](https://github.blog/2022-03-31-how-github-does-take-home-technical-interviews/)
 - [guardian/coding-exercises](https://github.com/guardian/coding-exercises)
+- [ParseForge/opus-technical-work-samples](https://github.com/ParseForge/opus-technical-work-samples) - Open-source runnable 60-minute technical work samples, synthetic fixtures, automated tests, and scoring rubrics for GTM, RevOps, AI Ops, and Senior Full-Stack/DevOps roles.
 - [Take-home vs whiteboard coding: The problem is bad interviews](https://blog.andrewrondeau.com/interviewing/software/careers/2020/08/04/take-home-vs-whiteboard-coding-the-problem-is-bad-interviews.html)
 - [Live Coding Interviews](https://garrettdimon.com/journal/posts/live-coding-interviews) describes ways in which a live coding interview won't give you accurate signals.
 
